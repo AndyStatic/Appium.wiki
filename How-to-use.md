@@ -9,3 +9,5 @@
 How to see your deviceId:
 1) cmd - cd to _adb.exe_
 2) cmd - _adb devices -l_
+
+To read app elements Ids, take screenshot by AppData\Local\Android\Sdk\tools\bin\uiautomatorviewer
